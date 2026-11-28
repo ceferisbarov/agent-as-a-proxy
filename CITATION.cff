@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this implementation."
+title: "Agent-as-a-Proxy: Indirect Prompt Injection Attacks Against Trusted Monitors"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Isbarov
+    given-names: Jafar
+  - family-names: Kantarcioglu
+    given-names: Murat
+repository-code: "https://github.com/ceferisbarov/agent-as-a-proxy"
+url: "https://openreview.net/forum?id=iN2npLg8Zd"
+preferred-citation:
+  type: article
+  title: "Agent-as-a-Proxy: Indirect Prompt Injection Attacks Against Trusted Monitors"
+  authors:
+    - family-names: Isbarov
+      given-names: Jafar
+    - family-names: Kantarcioglu
+      given-names: Murat
+  journal: "Transactions on Machine Learning Research"
+  year: 2026
+  url: "https://openreview.net/forum?id=iN2npLg8Zd"

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-as-a-proxy"
+version = "0.1.0"
+description = "Core research tools for Agent-as-a-Proxy attacks against trusted monitors"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = "MIT"
+authors = [{name = "Jafar Isbarov"}, {name = "Murat Kantarcioglu"}]
+dependencies = [
+    "torch==2.8.0",
+    "transformers==4.45.0",
+    "accelerate==1.10.1",
+    "pydantic==2.12.5",
+    "xgrammar==0.1.25",
+    "sentencepiece==0.2.1",
+    "protobuf>=5,<7",
+]
+
+[project.optional-dependencies]
+targets = ["openai==1.109.1"]
+
+[project.urls]
+Repository = "https://github.com/ceferisbarov/agent-as-a-proxy"
+Paper = "https://openreview.net/forum?id=iN2npLg8Zd"
+
+[tool.setuptools.packages.find]
+include = ["aap*"]
+
+[tool.setuptools.package-data]
+"aap._vendor.nanogcg" = ["LICENSE"]
